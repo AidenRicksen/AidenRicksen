@@ -1,6 +1,7 @@
 # Hi there, I'm Aiden!
 
-I was a **Cognitive Science and Artificial Intelligence student** at Tilburg University with a passion for building things — from machine learning models to games and simulations. And now I am following the bachelor up with the master **AI & Cybersecurity** at Tilburg University. 
+I was a **Cognitive Science and Artificial Intelligence** student at Tilburg University with a passion for building things, from machine learning models to games and simulations. Now, I am pursuing a Master's in **AI & Cybersecurity** at the same university.
+
 
 ---
 
